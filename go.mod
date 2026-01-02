@@ -2,6 +2,8 @@ module github.com/gopasspw/gopass
 
 go 1.24.1
 
+replace github.com/gopasspw/clipboard v0.0.4 => github.com/xervon/gopass-clipboard v0.0.0-20260102110611-c3964e2e063a
+
 require (
 	filippo.io/age v1.2.1
 	github.com/ProtonMail/go-crypto v1.3.0
